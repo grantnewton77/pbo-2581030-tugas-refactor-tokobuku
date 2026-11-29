@@ -4,21 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a3567b9a-fa18-4288-97c9-23017b0ab837" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/BisaDikirim.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/BisaDiunduh.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/BukuAudio.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Produk.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ProdukCetak.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ProdukDigital.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/TokoBukuKotor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/TokoBukuKotor.java" afterDir="false" />
-    </list>
+    <list default="true" id="a3567b9a-fa18-4288-97c9-23017b0ab837" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
