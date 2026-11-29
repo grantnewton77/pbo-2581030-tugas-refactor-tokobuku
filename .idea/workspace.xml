@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a3567b9a-fa18-4288-97c9-23017b0ab837" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/Keranjang.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PengirimNotifikasi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/StrukPrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LAPORAN.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -37,6 +35,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.TokoBukuKotor.executor": "Run",
+    "Application.TokoBukuSolid.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
